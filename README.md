@@ -52,7 +52,7 @@ Zero external dependencies. Pure JavaScript using Web Crypto (`globalThis.crypto
 ## Google Cloud OAuth Setup
 
 1. Create a Google Cloud project and enable the **Google Drive API**.
-2. Configure the OAuth consent screen and add the scope `https://www.googleapis.com/auth/drive.file`.
+2. Configure the OAuth consent screen (including Branding home page, privacy policy, and authorized domain if required to enable publishing), publish the app to **In production** (prevents 7-day Testing-mode refresh token expiry), and add the scope `https://www.googleapis.com/auth/drive.file`.
 3. Create an OAuth 2.0 Client ID of type **TVs and Limited Input devices**.
 4. Copy the Client ID (and Client Secret, if your client issues one) into the plugin settings or CLI `auth` prompt.
 
@@ -81,6 +81,13 @@ Trigger a silent sync externally via:
 ```text
 obsidian://braindump-sync
 ```
+
+## iOS & iPadOS Notes
+
+- Create a local vault with *Store in iCloud* turned **OFF** so encrypted Google Drive is the sole sync transport.
+- Keep a tiny hidden `.keep` file inside empty subfolders (e.g., `00 Inbox/.keep`) so Google Drive creates those directories and Obsidian mobile's existing-folder picker displays them.
+- When creating Markdown notes via Apple Shortcuts **Save File**, insert a **Set Name** action with *Don't Include File Extension* turned **ON** (and leave *Subpath* blank) so iOS writes `.md` instead of `.md.txt`.
+- If using iCloud-synced Shortcuts across both iPhone and iPad with local vaults, duplicate shortcuts per device or branch on **Get Device Details** (*Device Model*) so one device's `On My iPad` / `On My iPhone` folder bookmark does not overwrite the other.
 
 ## Headless CLI
 
