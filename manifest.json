@@ -1,0 +1,10 @@
+{
+  "id": "braindump-drive-sync",
+  "name": "BrainDump Drive Sync",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "End-to-end encrypted silent Google Drive sync for Obsidian vaults (desktop, iOS, iPadOS).",
+  "author": "hellker",
+  "authorUrl": "https://github.com/hellker",
+  "isDesktopOnly": false
+}

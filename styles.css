@@ -1,0 +1,180 @@
+/* BrainDump Drive Sync - theme-respecting settings and status styles */
+
+.bds-status-card {
+  background: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--radius-m);
+  padding: 12px 14px;
+  margin: 8px 0 16px;
+}
+
+.bds-status-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 6px;
+}
+
+.bds-status-title {
+  font-weight: 600;
+  color: var(--text-normal);
+}
+
+.bds-status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: var(--font-ui-smaller);
+  font-weight: 600;
+  border: 1px solid var(--background-modifier-border);
+  background: var(--background-primary);
+  color: var(--text-muted);
+}
+
+.bds-status-pill.is-ok {
+  color: var(--text-success, var(--interactive-accent));
+  border-color: var(--text-success, var(--interactive-accent));
+}
+
+.bds-status-pill.is-syncing {
+  color: var(--interactive-accent);
+  border-color: var(--interactive-accent);
+}
+
+.bds-status-pill.is-error {
+  color: var(--text-error);
+  border-color: var(--text-error);
+}
+
+.bds-status-pill.is-disabled {
+  color: var(--text-muted);
+}
+
+.bds-status-meta {
+  font-size: var(--font-ui-smaller);
+  color: var(--text-muted);
+  margin: 2px 0;
+  word-break: break-word;
+}
+
+.bds-error-banner {
+  margin-top: 8px;
+  padding: 8px 10px;
+  border-radius: var(--radius-s);
+  border: 1px solid var(--text-error);
+  color: var(--text-error);
+  background: var(--background-primary);
+  font-size: var(--font-ui-smaller);
+  word-break: break-word;
+}
+
+.bds-action-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.bds-btn-primary {
+  background: var(--interactive-accent);
+  color: var(--text-on-accent);
+  border: none;
+  border-radius: var(--radius-s);
+  padding: 6px 12px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.bds-btn-primary:hover {
+  background: var(--interactive-accent-hover);
+}
+
+.bds-btn-secondary {
+  background: var(--interactive-normal);
+  color: var(--text-normal);
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--radius-s);
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+.bds-btn-secondary:hover {
+  background: var(--interactive-hover);
+}
+
+.bds-device-box {
+  background: var(--background-secondary);
+  border: 1px solid var(--interactive-accent);
+  border-radius: var(--radius-m);
+  padding: 14px;
+  margin: 10px 0 16px;
+}
+
+.bds-device-label {
+  font-size: var(--font-ui-small);
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+
+.bds-device-code-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 8px 0;
+}
+
+.bds-device-code {
+  font-family: var(--font-monospace);
+  font-size: 1.5em;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  padding: 8px 14px;
+  background: var(--background-primary);
+  color: var(--text-normal);
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--radius-s);
+  user-select: all;
+}
+
+.bds-device-url {
+  display: inline-block;
+  margin: 6px 0;
+  color: var(--interactive-accent);
+  word-break: break-all;
+}
+
+.bds-device-status {
+  margin-top: 8px;
+  font-size: var(--font-ui-smaller);
+  color: var(--text-muted);
+}
+
+.bds-device-status.is-error {
+  color: var(--text-error);
+}
+
+.bds-device-status.is-ok {
+  color: var(--text-success, var(--interactive-accent));
+}
+
+.bds-textarea {
+  width: 100%;
+  min-height: 76px;
+  font-family: var(--font-monospace);
+  font-size: var(--font-ui-smaller);
+}
+
+.bds-note-muted {
+  color: var(--text-muted);
+  font-size: var(--font-ui-smaller);
+  margin: 4px 0 10px;
+}
+
+.bds-status-bar-item {
+  cursor: pointer;
+}
